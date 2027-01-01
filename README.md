@@ -1,4 +1,9 @@
-# BSS UART
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/bss-uart-dark.svg">
+    <img src="docs/logo/bss-uart-light.svg" width="521" alt="BSS UART">
+  </picture>
+</h1>
 
 [![Tests](../../actions/workflows/test.yaml/badge.svg)](../../actions/workflows/test.yaml) [![Layout](../../actions/workflows/gds.yaml/badge.svg)](../../actions/workflows/gds.yaml) [![Datasheet](../../actions/workflows/docs.yaml/badge.svg)](../../actions/workflows/docs.yaml)
 
